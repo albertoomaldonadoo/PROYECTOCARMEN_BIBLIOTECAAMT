@@ -1,0 +1,112 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alber\\Desktop\\PROYECTO-INTERFACES\\ProyectoBiblioteca_AMT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F4BB56D3-B359-45EB-BD72-0DAC2D0E746F}|ProyectoBiblioteca_AMT\\ProyectoBiblioteca_AMT.csproj|c:\\users\\alber\\desktop\\proyecto-interfaces\\proyectobiblioteca_amt\\proyectobiblioteca_amt\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4BB56D3-B359-45EB-BD72-0DAC2D0E746F}|ProyectoBiblioteca_AMT\\ProyectoBiblioteca_AMT.csproj|solutionrelative:proyectobiblioteca_amt\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4BB56D3-B359-45EB-BD72-0DAC2D0E746F}|ProyectoBiblioteca_AMT\\ProyectoBiblioteca_AMT.csproj|c:\\users\\alber\\desktop\\proyecto-interfaces\\proyectobiblioteca_amt\\proyectobiblioteca_amt\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F4BB56D3-B359-45EB-BD72-0DAC2D0E746F}|ProyectoBiblioteca_AMT\\ProyectoBiblioteca_AMT.csproj|solutionrelative:proyectobiblioteca_amt\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4BB56D3-B359-45EB-BD72-0DAC2D0E746F}|ProyectoBiblioteca_AMT\\ProyectoBiblioteca_AMT.csproj|c:\\users\\alber\\desktop\\proyecto-interfaces\\proyectobiblioteca_amt\\proyectobiblioteca_amt\\modelos\\genero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4BB56D3-B359-45EB-BD72-0DAC2D0E746F}|ProyectoBiblioteca_AMT\\ProyectoBiblioteca_AMT.csproj|solutionrelative:proyectobiblioteca_amt\\modelos\\genero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4BB56D3-B359-45EB-BD72-0DAC2D0E746F}|ProyectoBiblioteca_AMT\\ProyectoBiblioteca_AMT.csproj|c:\\users\\alber\\desktop\\proyecto-interfaces\\proyectobiblioteca_amt\\proyectobiblioteca_amt\\modelos\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4BB56D3-B359-45EB-BD72-0DAC2D0E746F}|ProyectoBiblioteca_AMT\\ProyectoBiblioteca_AMT.csproj|solutionrelative:proyectobiblioteca_amt\\modelos\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4BB56D3-B359-45EB-BD72-0DAC2D0E746F}|ProyectoBiblioteca_AMT\\ProyectoBiblioteca_AMT.csproj|c:\\users\\alber\\desktop\\proyecto-interfaces\\proyectobiblioteca_amt\\proyectobiblioteca_amt\\basededatos\\basededatoshelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4BB56D3-B359-45EB-BD72-0DAC2D0E746F}|ProyectoBiblioteca_AMT\\ProyectoBiblioteca_AMT.csproj|solutionrelative:proyectobiblioteca_amt\\basededatos\\basededatoshelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BaseDeDatosHelper.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Desktop\\PROYECTO-INTERFACES\\ProyectoBiblioteca_AMT\\ProyectoBiblioteca_AMT\\BaseDeDatos\\BaseDeDatosHelper.cs",
+              "RelativeDocumentMoniker": "ProyectoBiblioteca_AMT\\BaseDeDatos\\BaseDeDatosHelper.cs",
+              "ToolTip": "C:\\Users\\alber\\Desktop\\PROYECTO-INTERFACES\\ProyectoBiblioteca_AMT\\ProyectoBiblioteca_AMT\\BaseDeDatos\\BaseDeDatosHelper.cs",
+              "RelativeToolTip": "ProyectoBiblioteca_AMT\\BaseDeDatos\\BaseDeDatosHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T10:02:35.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Libro.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Desktop\\PROYECTO-INTERFACES\\ProyectoBiblioteca_AMT\\ProyectoBiblioteca_AMT\\Modelos\\Libro.cs",
+              "RelativeDocumentMoniker": "ProyectoBiblioteca_AMT\\Modelos\\Libro.cs",
+              "ToolTip": "C:\\Users\\alber\\Desktop\\PROYECTO-INTERFACES\\ProyectoBiblioteca_AMT\\ProyectoBiblioteca_AMT\\Modelos\\Libro.cs",
+              "RelativeToolTip": "ProyectoBiblioteca_AMT\\Modelos\\Libro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T10:01:59.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Genero.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Desktop\\PROYECTO-INTERFACES\\ProyectoBiblioteca_AMT\\ProyectoBiblioteca_AMT\\Modelos\\Genero.cs",
+              "RelativeDocumentMoniker": "ProyectoBiblioteca_AMT\\Modelos\\Genero.cs",
+              "ToolTip": "C:\\Users\\alber\\Desktop\\PROYECTO-INTERFACES\\ProyectoBiblioteca_AMT\\ProyectoBiblioteca_AMT\\Modelos\\Genero.cs",
+              "RelativeToolTip": "ProyectoBiblioteca_AMT\\Modelos\\Genero.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T10:00:26.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\alber\\Desktop\\PROYECTO-INTERFACES\\ProyectoBiblioteca_AMT\\ProyectoBiblioteca_AMT\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ProyectoBiblioteca_AMT\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\alber\\Desktop\\PROYECTO-INTERFACES\\ProyectoBiblioteca_AMT\\ProyectoBiblioteca_AMT\\MainWindow.xaml",
+              "RelativeToolTip": "ProyectoBiblioteca_AMT\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-06T09:55:14.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Desktop\\PROYECTO-INTERFACES\\ProyectoBiblioteca_AMT\\ProyectoBiblioteca_AMT\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ProyectoBiblioteca_AMT\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\alber\\Desktop\\PROYECTO-INTERFACES\\ProyectoBiblioteca_AMT\\ProyectoBiblioteca_AMT\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ProyectoBiblioteca_AMT\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T09:55:12.931Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

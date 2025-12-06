@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "z1pmAwGh8FI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\alber\\Desktop\\PROYECTO-INTERFACES\\ProyectoBiblioteca_AMT\\ProyectoBiblioteca_AMT\\ProyectoBiblioteca_AMT.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\alber\\.nuget\\packages\\stub.system.data.sqlite.core.netstandard\\1.0.119\\stub.system.data.sqlite.core.netstandard.1.0.119.nupkg.sha512",
+    "C:\\Users\\alber\\.nuget\\packages\\system.data.sqlite.core\\1.0.119\\system.data.sqlite.core.1.0.119.nupkg.sha512"
+  ],
+  "logs": []
+}
