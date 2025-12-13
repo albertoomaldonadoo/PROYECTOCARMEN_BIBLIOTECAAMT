@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:ProyectoBiblioteca_AMT"
         mc:Ignorable="d"
-        Title="Biblioteca de Alberto Maldonado Triana 2ºDAM 2025/26" Height="450" Width="800">
+        Title="Biblioteca de Alberto Maldonado Triana 2ºDAM 2025/26" Height="600" Width="800">
     <Grid Background="#F5F5F5">
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="250"/>
