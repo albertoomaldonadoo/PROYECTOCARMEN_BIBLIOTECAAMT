@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ProyectoBiblioteca_AMT")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+be8861fe9a59ca8b1f55bb938fa275b56aba0af7")]
 [assembly: System.Reflection.AssemblyProductAttribute("ProyectoBiblioteca_AMT")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ProyectoBiblioteca_AMT")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
